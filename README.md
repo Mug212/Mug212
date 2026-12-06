@@ -25,12 +25,7 @@ Also: Power BI, OpenCV, MediaPipe
 - [**Dev-tool-kit**](https://github.com/Mug212/Dev-tool-kit)
 - [**Portfolio**](https://github.com/Mug212/Portfolio)
 - **NIT Srinagar internship project**: built and deployed a MERN app end to end (Jun–Aug 2025)
-- 
-## 📊 GitHub Stats
-
-![Mohammad's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mug212&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mug212&layout=compact&hide_border=true)
-
+  
 ## 🎓 Background
 
 B.Tech in Computer Science, Mewar University (2022–2026)
