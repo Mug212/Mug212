@@ -18,10 +18,14 @@ Also: Power BI, OpenCV, MediaPipe
 
 ## 🚀 Things I've Built
 
-- **Writify**: an AI writing assistant. MERN stack with OpenAI integration.
-- **Ibn-e-Yousuf Fragrances**: a full-stack e-commerce app for fragrances and attars.
-- **NIT Srinagar internship project**: built and deployed a MERN app end to end during my Full Stack Developer internship (Jun–Aug 2025).
-
+- [**Ibn-E-Yousuf-Fragrance**](https://github.com/Mug212/Ibn-E-Yousuf-Fragrance): full-stack e-commerce app for fragrances and attars
+- [**ats-score-resume-builder**](https://github.com/Mug212/ats-score-resume-builder): resume builder with ATS scoring
+- [**flashpass-engine**](https://github.com/Mug212/flashpass-engine)
+- [**smart-prefetch-demo-app**](https://github.com/Mug212/smart-prefetch-demo-app)
+- [**Dev-tool-kit**](https://github.com/Mug212/Dev-tool-kit)
+- [**Portfolio**](https://github.com/Mug212/Portfolio)
+- **NIT Srinagar internship project**: built and deployed a MERN app end to end (Jun–Aug 2025)
+- 
 ## 📊 GitHub Stats
 
 ![Mohammad's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mug212&show_icons=true&hide_border=true)
